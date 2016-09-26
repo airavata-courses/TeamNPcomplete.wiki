@@ -1,6 +1,6 @@
 Welcome to the TeamNPcomplete wiki!
 
-MileStone1
+[ms1](https://github.com/airavata-courses/TeamNPcomplete/wiki/Milestone1)
  
 MileStone2
 
