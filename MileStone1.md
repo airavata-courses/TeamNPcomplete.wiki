@@ -1,6 +1,6 @@
 # MileStone 1
 ## User Interface
-### Here we write about UI technology
+### An User Interface has been provided for Data Ingestor web service, which acts as an entry point in the work flow. The technologies used are HTML, CSS, Javascript and JQuery. UI has a form with NEXRAD Station, Date Picker, Time (Hours), Time (minutes) and Time (Seconds) fields.
 ###    
 
 ## Service: Data Ingestor
