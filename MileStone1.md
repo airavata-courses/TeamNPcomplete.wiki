@@ -22,9 +22,10 @@
 
 ## Forecast Decision
 ### service four
+Decides whether to run forecast based on the input data received from Storm Clustering
 ###
 
 ## Forecast 
 ### last service
-###
+###Runs forecast and creates dummy KML file
 
