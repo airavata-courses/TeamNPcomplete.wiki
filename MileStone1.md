@@ -4,14 +4,12 @@
 ###  Response (generated URL) from the Data Ingestor will be displayed in the same page, just below the submit button.
 
 ## Service: Data Ingestor
-### This takes parameters from UI and sends back a URL.
-### Technologies used: JAVA, JAX-RS
+### This takes parameters from UI and sends back a URL. Technologies used: JAVA, JAX-RS
 
 
 ## Registry
-### This Service logs the user request and response from all the microservices. The microservices post the logs ###to registry which saves it in a database. Registry also exposes API's to get the logs from the database. 
-###Technologies uses: MySql, Java, REST
-###    
+### This Service logs the user request and response from all the microservices. The microservices post the logs ###to registry which saves it in a database. Registry also exposes API's to get the logs from the database. Technologies uses: MySql, Java, REST
+ 
 
 ## Storm Detector
 ### This service detects 3D storm characterized by the reflectivity over a given threshold. But for Milestone1, we are returning dummy data. Technologies used: JAVA, JAX-RS
@@ -20,10 +18,8 @@
 ### This service groups the storm events detected into spatial clusters usingDensity based clustering algorithm. But for Milestone1, we are returning dummy clusters. Technologies used: JAVA, JAX-RS
 
 ## Forecast Decision
-### Decides whether to run forecast based on the input data received from Storm Clustering.
-### Technologies used: Python, Flask
+### Decides whether to run forecast based on the input data received from Storm Clustering. Technologies used: Python, Flask
 
 ## Forecast 
-### Runs forecast and creates dummy KML file
-### Technologies used: Python, Flask
+### Runs forecast and creates dummy KML file. Technologies used: Python, Flask
 
