@@ -8,7 +8,7 @@
 ###    
 
 ## Registry
-### This Service logs the user request and response from all the microservices. The microservices post the logs to registry which saves it in a database. Registry also exposes API's to get the logs from the database. 
+### This Service logs the user request and response from all the microservices. The microservices post the logs ###to registry which saves it in a database. Registry also exposes API's to get the logs from the database. 
 ###Technologies uses: MySql, Java, REST
 ###    
 
@@ -22,7 +22,7 @@
 
 ## Forecast Decision
 ### service four
-Decides whether to run forecast based on the input data received from Storm Clustering
+### Decides whether to run forecast based on the input data received from Storm Clustering
 ###
 
 ## Forecast 
