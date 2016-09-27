@@ -7,19 +7,19 @@
 ### This takes parameters from UI and sends back a URL. Technologies used: JAVA, JAX-RS
 
 
-## Registry
+## Service: Registry
 ### This Service logs the user request and response from all the microservices. The microservices post the logs ###to registry which saves it in a database. Registry also exposes API's to get the logs from the database. Technologies uses: MySql, Java, REST
  
 
-## Storm Detector
+## Service: Storm Detector
 ### This service detects 3D storm characterized by the reflectivity over a given threshold. But for Milestone1, we are returning dummy data. Technologies used: JAVA, JAX-RS
 
-## Storm Clustering
+## Service: Storm Clustering
 ### This service groups the storm events detected into spatial clusters usingDensity based clustering algorithm. But for Milestone1, we are returning dummy clusters. Technologies used: JAVA, JAX-RS
 
-## Forecast Decision
+## Service: Forecast Decision
 ### Decides whether to run forecast based on the input data received from Storm Clustering. Technologies used: Python, Flask
 
-## Forecast 
+## Service: Forecast 
 ### Runs forecast and creates dummy KML file. Technologies used: Python, Flask
 
